@@ -46,7 +46,7 @@ export default function Navbar() {
         <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-2">
             <img
-              src="/public/logo.png"
+              src="/logo.png"
               alt="Empower Rehab Clinic"
               className="w-16 h-16 object-contain"
             />

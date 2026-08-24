@@ -3,15 +3,15 @@ export const clinic = {
   tagline: "Move Better - Live Stronger",
   phone: "+92 304 5842610",
   whatsapp: "923045842610",
-  email: "gillsanaya844@gmail.com",
+  email: "mohsinrasool670@gmail.com",
   address: "c, Almakkah Colony Butt Chowk Township, College Rd, Sector Ahmed Avenue, Lahore, 54000",
   mapEmbedSrc:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.925320980807!2d74.29106949999999!3d31.443722800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919017fc0a88c5f%3A0xcac8786beefe3a1d!2sEmpower%20Rehab%20Clinic!5e0!3m2!1sen!2s!4v1787558376845!5m2!1sen!2s",
   mapLink: "https://maps.app.goo.gl/",
   footerContent:"Empower Rehab Clinic provides excellence in clinical care and education in the field of rehabilitation,aiming for optimal quality of life for individuals with physical disabilities.",
   hours: [
-    { days: "Monday – Saturday", time: "3:00 PM – 9:00 PM" },
-    { days: "Sunday", time: "Closed" },
+    { days: "Monday – Sunday", time: "11:00 AM – 11:00 PM" }
+    //{ days: "Sunday", time: "Closed" },
   ],
   social: {
     facebook: "https://www.facebook.com/#",
@@ -28,12 +28,18 @@ export const mission = {
 };
 
 export const affiliations = [
-  { role: "Clinical Supervisor", place: "Ghurki Trust & Teaching Hospital" },
-  { role: "Head of Department", place: "Punjab Medical Centre" },
-  { role: "Visiting Physiotherapist", place: "Akram Medical Complex" },
-  { role: "Visiting Physiotherapist", place: "Niazi Hospital (Indoor)" },
-  { role: "Visiting Physiotherapist", place: "Ammar Hospital (Indoor)" },
+  { role: "Clinical Supervisor", place: "University of Lahore" },
+  { role: "Head of Department", place: "Empower Rehab Clinic" },
+  { role: "Clinical Supervisor", place: "Children's Hospital, University of Child Health Sciences Lahore" },
+  { role: "Visiting Physiotherapist", place: "Lateef Hospital" },
+  { role: "Visiting Physiotherapist", place: "Liaqat Hospital" },
 ];
+
+export const credentials = {
+  internationalLicense: "Pending update",
+  experience: "16+ years",
+};
+
 
 // The recovery process — grounded in an actual physiotherapy assessment
 // workflow (goniometer-based range-of-motion measurement), not a generic
@@ -88,7 +94,7 @@ export const faqs = [
   {
     question: "Who is the best physiotherapist in Lahore?",
     answer:
-      "\"Empower Rehab Clinic\" leads our clinical team, with over 20 years of experience treating orthopedic, neuro, and post-surgical patients across Lahore. Our full team includes senior and junior physiotherapists specialized across back pain, knee pain, sports injury, and post-operative rehabilitation.",
+      `\"Empower Rehab Clinic\" leads our clinical team, with over ${credentials.experience} of experience treating orthopedic, neuro, and post-surgical patients across Lahore. Our full team includes senior and junior physiotherapists specialized across back pain, knee pain, sports injury, and post-operative rehabilitation.`,
   },
   {
     question: "How many sessions will I need?",

@@ -1,159 +1,111 @@
 // category: "specialized-in" | "core-expertise" | "rehabilitation-excellence"
 // Each has a unique slug for detail-page routing (/services/:slug)
 const services = [
-  // --- Specialized In (condition overview) ---
+  // --- Electrotherapy ---
   {
-    id: "back-pain",
-    slug: "back-pain",
+    id: "electrotherapy",
+    slug: "electrotherapy",
     category: "specialized-in",
-    title: "Back Pain",
-    summary: "Targeted physiotherapy to relieve pain, restore mobility, and strengthen your spine for long-term relief.",
+    title: "Electrotherapy Services",
+    summary: "Advanced electrotherapy techniques for pain relief, muscle stimulation, and accelerated tissue healing.",
     detail:
-      "Back pain can stem from poor posture, disc issues, muscle strain, or long hours at a desk. Our assessment identifies the root cause using range-of-motion testing and postural analysis, then builds a treatment plan combining manual therapy, targeted strengthening, and posture correction.",
-    image: "/services/back-pain.jpg",
-  },
-  {
-    id: "neck-pain",
-    slug: "neck-pain",
-    category: "specialized-in",
-    title: "Neck Pain",
-    summary: "Effective therapy to ease stiffness, reduce tension, and restore natural neck movement.",
-    detail:
-      "Chronic neck pain is often linked to screen time, sleep posture, or cervical spine conditions. We combine manual mobilization, guided stretching, and ergonomic guidance to relieve tension and restore comfortable range of motion.",
-    image: "/services/neck-pain.jpg",
-  },
-  {
-    id: "knee-pain",
-    slug: "knee-pain",
-    category: "specialized-in",
-    title: "Knee Pain",
-    summary: "Reduce pain, restore movement, and get back to daily activities with expert care.",
-    detail:
-      "Whether from arthritis, overuse, or injury, knee pain responds well to a structured physiotherapy plan — strengthening the muscles that support the joint, improving flexibility, and reducing load-bearing strain.",
-    image: "/services/knee-pain.jpg",
-  },
-  {
-    id: "sciatica",
-    slug: "sciatica",
-    category: "specialized-in",
-    title: "Sciatica",
-    summary: "Specialized care to relieve nerve pain, reduce inflammation, and improve lower body mobility.",
-    detail:
-      "Sciatica causes radiating pain along the sciatic nerve, often from a compressed disc. Our approach focuses on decompression techniques, nerve gliding exercises, and core stabilization to relieve pressure and prevent recurrence.",
-    image: "/services/sciatica.jpg",
+      "Electrotherapy uses electrical energy for therapeutic purposes including pain management, muscle re-education, and tissue repair. Our services include TENS, IFT, ultrasound therapy, and neuromuscular electrical stimulation (NMES) tailored to your specific condition.",
+    image: "/services/post-operative-rehab.jpg",
   },
 
-  // --- Core Expertise (Focused Care) ---
+  // --- Rehabilitation ---
   {
-    id: "neck-pain-expert",
-    slug: "neck-pain-expert",
-    category: "core-expertise",
-    title: "Neck Pain Expert",
-    summary: "A neck pain expert diagnoses and treats cervical spine conditions to relieve pain, restore mobility, and improve posture through targeted therapy and care.",
+    id: "rehabilitation",
+    slug: "rehabilitation-services",
+    category: "specialized-in",
+    title: "Rehabilitation Services",
+    summary: "Comprehensive rehabilitation programs designed to restore function and improve quality of life.",
     detail:
-      "Our senior physiotherapists specialize in cervical spine assessment, using goniometric range-of-motion measurement to track progress session over session, tailoring manual therapy and exercise progression to your specific diagnosis.",
-    image: "/services/neck-pain-expert.jpg",
-  },
-  {
-    id: "frozen-shoulder",
-    slug: "frozen-shoulder",
-    category: "core-expertise",
-    title: "Frozen Shoulder",
-    summary: "Gentle, guided therapy to reduce stiffness, restore range of motion, and ease shoulder pain.",
-    detail:
-      "Frozen shoulder is treated in stages — starting with pain control and gentle mobilization, progressing to active stretching and strengthening as range of motion returns. Consistency across sessions is key to full recovery.",
-    image: "/services/frozen-shoulder.jpg",
-  },
-  {
-    id: "acl-rehab",
-    slug: "acl-rehab",
-    category: "core-expertise",
-    title: "ACL Rehab",
-    summary: "ACL rehab focuses on restoring knee stability, strength, and range of motion after ligament injury or reconstruction through progressive exercises and physiotherapy.",
-    detail:
-      "Our ACL rehab program follows a structured, milestone-based progression — from early swelling and pain control through to strength rebuilding, balance training, and sport-specific return-to-activity conditioning.",
-    image: "/services/acl-rehab.jpg",
-  },
-  {
-    id: "tkr-rehab",
-    slug: "tkr-rehab",
-    category: "core-expertise",
-    title: "Total Knee Replacement (TKR) Rehab",
-    summary: "Effective therapy to ease stiffness, reduce swelling, and restore natural knee movement after total knee replacement surgery.",
-    detail:
-      "Post-TKR rehabilitation focuses on regaining full knee extension and flexion, rebuilding quadriceps strength, and restoring a confident, pain-free walking gait through a progressive, supervised exercise program.",
-    image: "/services/tkr-rehab.jpg",
-  },
-  {
-    id: "hip-pain-management",
-    slug: "hip-pain-management",
-    category: "core-expertise",
-    title: "Hip Pain Management",
-    summary: "Hip pain management focuses on reducing pain and improving mobility through exercises, physiotherapy, and lifestyle modifications.",
-    detail:
-      "We assess hip mechanics, gait, and surrounding muscle strength to identify the source of pain — then combine manual therapy with a targeted strengthening and mobility program to restore comfortable movement.",
-    image: "/services/hip-pain.jpg",
-  },
-  {
-    id: "knee-pain-specialist",
-    slug: "knee-pain-specialist",
-    category: "core-expertise",
-    title: "Knee Pain Specialist",
-    summary: "A knee pain specialist diagnoses and treats knee conditions using targeted therapies, rehabilitation, and medical interventions to restore function and relieve pain.",
-    detail:
-      "From ligament injuries to degenerative joint conditions, our knee specialists build individualized treatment plans that combine manual therapy, targeted exercise, and progress tracking through every stage of recovery.",
-    image: "/services/knee-pain-specialist.jpg",
-  },
-  {
-    id: "back-pain-specialist",
-    slug: "back-pain-specialist",
-    category: "core-expertise",
-    title: "Back Pain Specialist",
-    summary: "A back pain specialist evaluates and treats spinal conditions to relieve pain, improve mobility, and restore functional movement through targeted care and rehabilitation.",
-    detail:
-      "Our back pain specialists conduct a detailed spinal assessment before building a plan combining manual therapy, core stabilization, and posture retraining aimed at long-term, not just short-term, relief.",
-    image: "/services/back-pain-specialist.jpg",
+      "Our rehabilitation services address a wide range of conditions including post-surgical recovery, neurological conditions, and chronic pain. We create personalized treatment plans combining physical therapy, exercise, and patient education to help you regain independence.",
+    image: "/services/post-operative-rehab.jpg",
   },
 
-  // --- Rehabilitation Excellence ---
+  // --- Physiotherapy ---
   {
-    id: "frozen-shoulder-rehab",
-    slug: "frozen-shoulder-rehab",
-    category: "rehabilitation-excellence",
-    title: "Frozen Shoulder Rehab",
-    summary: "Frozen shoulder rehab focuses on relieving stiffness and restoring shoulder mobility through guided stretching, strengthening exercises, and physiotherapy.",
+    id: "physiotherapy",
+    slug: "physiotherapy",
+    category: "core-expertise",
+    title: "Physiotherapy Services",
+    summary: "Expert physiotherapy to relieve pain, restore movement, and rebuild strength for lasting wellness.",
     detail:
-      "A staged rehabilitation program addressing each phase of frozen shoulder — freezing, frozen, and thawing — with therapy intensity adjusted to match what your shoulder can tolerate at each point.",
-    image: "/services/frozen-shoulder-rehab.jpg",
+      "Our physiotherapy services address musculoskeletal conditions, sports injuries, and movement disorders. Using evidence-based techniques like manual therapy, therapeutic exercise, and patient education, we help you achieve your recovery goals.",
+    image: "/services/post-operative-rehab.jpg",
   },
+
+  // --- Occupational Therapy ---
   {
-    id: "acl-reconstruction-rehab",
-    slug: "acl-reconstruction-rehab",
-    category: "rehabilitation-excellence",
-    title: "ACL Reconstruction Rehab",
-    summary: "ACL reconstruction rehab focuses on restoring knee strength, stability, and full function after surgery through a structured, progressive physiotherapy program.",
+    id: "occupational-therapy",
+    slug: "occupational-therapy",
+    category: "core-expertise",
+    title: "Occupational Therapy",
+    summary: "Occupational therapy helps you regain independence in daily activities through personalized interventions and support.",
     detail:
-      "Following ACL reconstruction surgery, our program guides patients through post-surgical protocols — from protecting the graft in early weeks to rebuilding strength, agility, and confidence for return to sport.",
-    image: "/services/acl-reconstruction-rehab.jpg",
+      "Our occupational therapists work with you to overcome physical, cognitive, or sensory challenges that affect daily life. We focus on adapting tasks, modifying environments, and building skills for meaningful participation in work, home, and community life.",
+    image: "/services/post-operative-rehab.jpg",
   },
+
+  // --- Speech Therapy ---
   {
-    id: "sports-injuries",
-    slug: "sports-injuries",
+    id: "speech-therapy",
+    slug: "speech-therapy",
     category: "rehabilitation-excellence",
-    title: "Sports Injuries",
-    summary: "Fast, focused rehabilitation to help you recover safely and return to peak performance.",
+    title: "Speech Therapy",
+    summary: "Speech therapy helps children and adults overcome communication and swallowing challenges with professional care.",
     detail:
-      "Athletes need recovery plans that respect training timelines. We combine injury-specific treatment with sport-specific conditioning, so you return to training stronger and less prone to re-injury.",
-    image: "/services/sports-injuries.jpg",
+      "Our speech and language pathologists assess and treat speech disorders, language delays, voice issues, and swallowing difficulties. We provide individualized therapy to improve communication skills, cognitive-linguistic function, and feeding safety.",
+    image: "/services/post-operative-rehab.jpg",
   },
+
+  // --- Special Education ---
   {
-    id: "post-operative-rehabilitation",
-    slug: "post-operative-rehabilitation",
-    category: "rehabilitation-excellence",
-    title: "Post-Operative Rehabilitation",
-    summary: "Post-operative rehabilitation helps restore movement, strength, and function after surgery while promoting safe and effective recovery.",
+    id: "special-education",
+    slug: "special-education",
+    category: "specialized-in",
+    title: "Special Education In Lahore",
+    summary: "Tailored educational support for children with special needs to reach their full potential.",
     detail:
-      "Whether recovering from orthopedic, pelvic, or general surgery, our post-operative programs are built around your surgeon's protocol, guiding safe progression from early mobilization to full functional recovery.",
+      "Our special education program provides individualized instruction and support for children with learning disabilities, developmental delays, and neurodevelopmental conditions. We use evidence-based teaching strategies and assistive technologies to enhance learning outcomes.",
+    image: "/services/post-operative-rehab.jpg",
+  },
+
+  // --- Behavioural Therapy ---
+  {
+    id: "behavioural-therapy",
+    slug: "behavioural-therapy",
+    category: "rehabilitation-excellence",
+    title: "Behavioural Therapy",
+    summary: "Behavioural therapy supports positive behavior change and emotional well-being for children and adults.",
+    detail:
+      "Our behavioural therapists use evidence-based approaches including Applied Behavior Analysis (ABA), cognitive-behavioral strategies, and positive behavior support to address challenging behaviors, develop life skills, and improve social-emotional well-being.",
+    image: "/services/post-operative-rehab.jpg",
+  },
+
+  // --- Sensory Therapy ---
+  {
+    id: "sensory-therapy",
+    slug: "sensory-therapy",
+    category: "core-expertise",
+    title: "Sensory Therapy",
+    summary: "Sensory therapy helps children regulate their responses to sensory input for improved focus and daily functioning.",
+    detail:
+      "Our sensory therapy program supports individuals with sensory processing difficulties. Using sensory integration techniques, we help regulate responses to touch, sound, movement, and visual input — improving attention, behavior, and participation in daily activities.",
+    image: "/services/post-operative-rehab.jpg",
+  },
+
+  // --- Special Children School ---
+  {
+    id: "special-children-school",
+    slug: "special-children-school",
+    category: "specialized-in",
+    title: "Special Children School",
+    summary: "A nurturing educational environment for special children, combining therapy and learning under one roof.",
+    detail:
+      "Our special children school provides a supportive, inclusive environment where education and therapy work together. We offer individualized education plans, therapy integration, and small class sizes to help each child thrive academically, socially, and emotionally.",
     image: "/services/post-operative-rehab.jpg",
   },
 ];

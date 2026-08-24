@@ -19,9 +19,9 @@ export default function Footer() {
           <div className="flex items-center gap-2 mb-4">
             <Link to="/" className="flex items-center gap-2">
             <img
-              src="/public/footer-logo.png"
+              src="/footer-logo.png"
               alt={clinic.name}
-              className="w-48 h-24 object-fill"
+              className="w-24 h-24 object-fill"
             />
           </Link>
           </div>

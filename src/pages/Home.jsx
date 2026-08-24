@@ -14,7 +14,7 @@ import {
   getReviews,
   getBlogPosts,
 } from "../services/dataService";
-import { clinic, recoveryProcess, whyChooseUs, faqs } from "../data/siteContent";
+import { clinic, credentials, recoveryProcess, whyChooseUs, faqs } from "../data/siteContent";
 
 export default function Home() {
   const [services, setServices] = useState([]);
@@ -74,7 +74,7 @@ export default function Home() {
               />
             </div>
             <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl px-5 py-4 hidden sm:block">
-              <p className="font-display text-2xl font-semibold text-clinic-900">20+ yrs</p>
+              <p className="font-display text-2xl font-semibold text-clinic-900">{credentials.experience}</p>
               <p className="text-xs text-ink-500 uppercase tracking-wide font-mono">Clinical Experience</p>
             </div>
           </div>

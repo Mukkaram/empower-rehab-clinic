@@ -1,3 +1,4 @@
+import { credentials } from "../data/siteContent";
 // Each record is shaped like a future DB row (id, fields) so this
 // can migrate to a `team` table with no structural change later.
 const team = [
@@ -7,7 +8,7 @@ const team = [
     title: "Chief Physiotherapist",
     tier: "chief",
     photo: "/team/meer-shakeel.png",
-    bio: "Founder of \"Empower Rehab Clinic\", with over 20 years of experience treating orthopedic, neuro, and post-surgical patients across Lahore.",
+    bio: `Founder of \"Empower Rehab Clinic\", with over {credentials.experience} of experience treating orthopedic, neuro, and post-surgical patients across Lahore.`,
     roles: [
       "Clinical Supervisor — Ghurki Trust & Teaching Hospital",
       "Head of Department — Punjab Medical Centre",
