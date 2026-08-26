@@ -7,6 +7,7 @@ import ServiceCard from "../components/ServiceCard";
 import ReviewCarousel from "../components/ReviewCarousel";
 import FAQAccordion from "../components/FAQAccordion";
 import MapEmbed from "../components/MapEmbed";
+import HealthcareIcon from "../components/HealthcareIcon";
 import GoniometerArc from "../components/GoniometerArc";
 import {
   getServices,
@@ -15,8 +16,6 @@ import {
   getBlogPosts,
 } from "../services/dataService";
 import { clinic, credentials, recoveryProcess, whyChooseUs, faqs,features } from "../data/siteContent";
-import HealthcareIcon from "../../../HealthcareIcon";
-
 export default function Home() {
   const [services, setServices] = useState([]);
   const [team, setTeam] = useState([]);

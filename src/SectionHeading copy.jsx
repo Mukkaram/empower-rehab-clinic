@@ -1,6 +1,5 @@
 import GoniometerArc from "./GoniometerArc";
-import HealthcareIcon from "./HealthcareIcon";
-
+import HealthcareIcon from "../components/HealthcareIcon";
 export default function SectionHeading({
   eyebrow,
   title,
