@@ -1,9 +1,11 @@
+import HealthcareIcon from "../../../HealthcareIcon";
 import GoniometerArc from "./GoniometerArc";
 
 export default function SectionHeading({
   eyebrow,
   title,
   description,
+  iconName="",
   align = "center",
   light = false,
 }) {
@@ -22,9 +24,15 @@ export default function SectionHeading({
       >
         {title}
       </h2>
-      <GoniometerArc
+      {/* <GoniometerArc
         className={`w-16 h-9 mt-4 ${isCenter ? "mx-auto" : ""}`}
         color={light ? "#55C3CC" : "#149EAE"}
+      /> */}
+      <HealthcareIcon
+      name={iconName}
+      className={`w-16 h-9 mt-4 ${isCenter ? "mx-auto" : ""}`}
+      color={light ? "#55C3CC" : "#149EAE"}
+      strokeWidth="1"
       />
       {description && (
         <p
